@@ -53,13 +53,13 @@ git clone https://github.com/donbr/developerWorks.git
 cd ~/HyperledgerComposer/developerWorks/iot-coldchain-network
 npm install
 
-composer network install -c PeerAdmin@hlfv1 -a dist/iot-perishable-network-advanced.bna@0.1.13
+composer network install -c PeerAdmin@hlfv1 -a dist/iot-coldchain-network.bna@0.1.13
 
-composer network start --networkName iot-perishable-network-advanced --networkVersion 0.1.13 -A admin -S adminpw -c PeerAdmin@hlfv1
+composer network start --networkName iot-coldchain-network --networkVersion 0.1.13 -A admin -S adminpw -c PeerAdmin@hlfv1
 
-composer card import -f admin@iot-perishable-network-advanced.card
+composer card import -f admin@iot-coldchain-network.card
 
-composer-rest-server -c admin@iot-perishable-network-advanced  -n always -w true
+composer-rest-server -c admin@iot-coldchain-network -n always -w true
 
 ```
 
@@ -73,21 +73,21 @@ curl -X POST --header 'Content-Type: application/json' --header 'Accept: applica
 
 # Create identities in new terminal window
 ```bash
-cd ~/HyperledgerComposer/developerWorks/iot-perishable-network-advanced
+cd ~/HyperledgerComposer/developerWorks/iot-colchain-network
 
-composer identity issue -c admin@iot-perishable-network-advanced  -f grower1.card -u grower1 -a 'resource:org.acme.shipping.perishable.Grower#farmer@email.com'
+composer identity issue -c admin@iot-coldchain-network -f grower1.card -u grower1 -a 'resource:org.acme.shipping.perishable.Grower#farmer@email.com'
 composer card import -f grower1.card 
 
-composer identity issue -c admin@iot-perishable-network-advanced  -f shipper1.card -u shipper1 -a 'resource:org.acme.shipping.perishable.Shipper#shipper@email.com'
+composer identity issue -c admin@iot-coldchain-network -f shipper1.card -u shipper1 -a 'resource:org.acme.shipping.perishable.Shipper#shipper@email.com'
 composer card import -f shipper1.card
 
-composer identity issue -c admin@iot-perishable-network-advanced  -f importer1.card -u importer1 -a 'resource:org.acme.shipping.perishable.Importer#supermarket@email.com'
+composer identity issue -c admin@iot-coldchain-network -f importer1.card -u importer1 -a 'resource:org.acme.shipping.perishable.Importer#supermarket@email.com'
 composer card import -f importer1.card
 
-composer identity issue -c admin@iot-perishable-network-advanced  -f sensor_temp1.card -u sensor_temp1 -a 'resource:org.acme.shipping.perishable.TemperatureSensor#SENSOR_TEMP001'
+composer identity issue -c admin@iot-coldchain-network -f sensor_temp1.card -u sensor_temp1 -a 'resource:org.acme.shipping.perishable.TemperatureSensor#SENSOR_TEMP001'
 composer card import -f sensor_temp1.card
 
-composer identity issue -c admin@iot-perishable-network-advanced  -f sensor_gps1.card -u sensor_gps1 -a 'resource:org.acme.shipping.perishable.GpsSensor#SENSOR_GPS001'
+composer identity issue -c admin@iot-coldchain-network -f sensor_gps1.card -u sensor_gps1 -a 'resource:org.acme.shipping.perishable.GpsSensor#SENSOR_GPS001'
 composer card import -f sensor_gps1.card
 
 ```
@@ -95,7 +95,7 @@ composer card import -f sensor_gps1.card
 # Create Angular UI for assets
  * not part of original tutorial
 ```bash
-cd ~/HyperledgerComposer/developerWorks/iot-perishable-network-advanced
+cd ~/HyperledgerComposer/developerWorks/iot-coldchain-network
 yo hyperledger-composer:angular
 
 ```
@@ -109,7 +109,7 @@ yo hyperledger-composer:angular
 ? Author name: Don Branson
 ? Author email: don.branson@ibm.com
 ? License: Apache-2.0
-? Name of the Business Network card: admin@iot-perishable-network-advanced 
+? Name of the Business Network card: admin@iot-coldchain-network
 ? Do you want to generate a new REST API or connect to an existing REST API?  Connect to an existing REST API
 ? REST server address: http://localhost
 ? REST server port: 3000
@@ -140,20 +140,20 @@ NOTE:  press CTRL+C to quit
 
 # submit sample transactions
 ```bash
-composer transaction submit --card grower1@iot-perishable-network-advanced -d '{"$class": "org.acme.shipping.perishable.ShipmentPacked", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card grower1@iot-coldchain-network -d '{"$class": "org.acme.shipping.perishable.ShipmentPacked", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
-composer transaction submit --card shipper1@iot-perishable-network-advanced -d '{"$class": "org.acme.shipping.perishable.ShipmentPickup", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card shipper1@iot-coldchain-network-d '{"$class": "org.acme.shipping.perishable.ShipmentPickup", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
-composer transaction submit --card shipper1@iot-perishable-network-advanced -d '{"$class": "org.acme.shipping.perishable.ShipmentLoaded", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card shipper1@iot-coldchain-network -d '{"$class": "org.acme.shipping.perishable.ShipmentLoaded", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
-composer transaction submit --card sensor_temp1@iot-perishable-network-advanced -d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 2, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card sensor_temp1@iot-coldchain-network -d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 2, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
-composer transaction submit --card sensor_temp1@iot-perishable-network-advanced -d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 3, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card sensor_temp1@iot-coldchain-network-d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 3, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
-composer transaction submit --card sensor_temp1@iot-perishable-network-advanced -d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 11, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card sensor_temp1@iot-coldchain-network -d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 11, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
-composer transaction submit --card sensor_gps1@iot-perishable-network-advanced -d '{"$class": "org.acme.shipping.perishable.GpsReading", "readingTime": "2200", "readingDate": "20171118", "latitude": "40.6840", "latitudeDir": "N", "longitude": "74.0062", "longitudeDir": "W", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}' 
+composer transaction submit --card sensor_gps1@iot-coldchain-network -d '{"$class": "org.acme.shipping.perishable.GpsReading", "readingTime": "2200", "readingDate": "20171118", "latitude": "40.6840", "latitudeDir": "N", "longitude": "74.0062", "longitudeDir": "W", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}' 
 
-composer transaction submit --card importer1@iot-perishable-network-advanced -d '{"$class": "org.acme.shipping.perishable.ShipmentReceived", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card importer1@iot-coldchain-network -d '{"$class": "org.acme.shipping.perishable.ShipmentReceived", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
 ```
