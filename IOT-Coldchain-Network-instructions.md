@@ -53,7 +53,7 @@ git clone https://github.com/donbr/developerWorks.git
 cd ~/HyperledgerComposer/developerWorks/iot-coldchain-network
 npm install
 
-composer network install -c PeerAdmin@hlfv1 -a dist/iot-coldchain-network.bna@0.1.13
+composer network install -c PeerAdmin@hlfv1 -a dist/iot-coldchain-network.bna
 
 composer network start --networkName iot-coldchain-network --networkVersion 0.1.13 -A admin -S adminpw -c PeerAdmin@hlfv1
 
