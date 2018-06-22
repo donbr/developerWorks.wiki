@@ -50,7 +50,7 @@ mv HyperledgerComposer "HyperledgerComposer-$(date +"%Y-%m-%d %H-%M-%S")"
 mkdir HyperledgerComposer && cd HyperledgerComposer
 git clone https://github.com/donbr/developerWorks.git
 
-cd ~/HyperledgerComposer/developerWorks/iot-perishable-network-advanced
+cd ~/HyperledgerComposer/developerWorks/iot-coldchain-network
 npm install
 
 composer network install -c PeerAdmin@hlfv1 -a dist/iot-perishable-network-advanced.bna@0.1.13
