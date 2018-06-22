@@ -144,7 +144,7 @@ composer transaction submit --card grower1@iot-coldchain-network -d '{"$class": 
 
 ```
 ```bash
-composer transaction submit --card shipper1@iot-coldchain-network-d '{"$class": "org.acme.shipping.perishable.ShipmentPickup", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card shipper1@iot-coldchain-network -d '{"$class": "org.acme.shipping.perishable.ShipmentPickup", "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
 ```
 ```bash
@@ -156,7 +156,7 @@ composer transaction submit --card sensor_temp1@iot-coldchain-network -d '{ "$cl
 
 ```
 ```bash
-composer transaction submit --card sensor_temp1@iot-coldchain-network-d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 3, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
+composer transaction submit --card sensor_temp1@iot-coldchain-network -d '{ "$class": "org.acme.shipping.perishable.TemperatureReading", "centigrade": 3, "shipment": "resource:org.acme.shipping.perishable.Shipment#SHIP_001"}'
 
 ```
 ```bash
