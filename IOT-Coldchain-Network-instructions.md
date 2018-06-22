@@ -48,7 +48,7 @@ composer-playground
 cd ~
 mv HyperledgerComposer "HyperledgerComposer-$(date +"%Y-%m-%d %H-%M-%S")"
 mkdir HyperledgerComposer && cd HyperledgerComposer
-git clone https://github.com/makotogo/developerWorks.git
+git clone https://github.com/donbr/developerWorks.git
 
 cd ~/HyperledgerComposer/developerWorks/iot-perishable-network-advanced
 npm install
