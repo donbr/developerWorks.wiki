@@ -1,4 +1,5 @@
-The Hyperledger Composer tools for Visual Studio Code include the ability to view a UML version of the 
+The Hyperledger Composer tools for Visual Studio Code include the ability to view a UML version of the blockchain network.  The following steps allow you to customize the default format of the model, but must be re-done each time you want to capture changes to your business network definition in the model.
+
 ```bash
 composer generator create -a ./dist/iot-coldchain-network.bna -f PlantUML -o .
 ```
