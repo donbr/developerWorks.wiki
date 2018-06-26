@@ -12,3 +12,5 @@ Look at the following example for formatting guidance:  ./model-formatted.puml
 To generate a model based on the puml file, simply right click and select _Export Workspace Diagrams_.  I've found the generator work best with PNG diagrams.
 
 ![Blockchain Network - Part 1](https://github.com/donbr/developerWorks/blob/master/out/iot-coldchain-network/model/composer%20page%201.png)
+
+![Blockchain Network - Part 2](https://github.com/donbr/developerWorks/blob/master/out/iot-coldchain-network/model/composer%20page%202.png)
