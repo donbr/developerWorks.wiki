@@ -40,8 +40,9 @@ cd ~/fabric-tools
 ```
 
 ## start Playground web app
-
+```bash
 composer-playground
+```
 
 # IOT network and rest server setup
 ```bash
