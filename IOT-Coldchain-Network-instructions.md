@@ -105,7 +105,7 @@ yo hyperledger-composer:angular
 ```bash
 **Welcome to the Hyperledger Composer Angular project generator**
 ? Do you want to connect to a running Business Network? Yes
-? Project name: iot-perishable-app
+? Project name: iot-coldchain-app
 ? Description: Hyperledger Composer Angular project
 ? Author name: Don Branson
 ? Author email: don.branson@ibm.com
