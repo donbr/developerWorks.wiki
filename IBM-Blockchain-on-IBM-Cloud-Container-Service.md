@@ -33,6 +33,10 @@ bx target -o branson-ibm -s dev
 ```bash
 bx cs cluster-create --name blockchain
 ```
+NOTE:  to remove an existing cluster
+```bash
+bx cs cluster-rm blockchain
+```
 
 3. monitor progress of cluster creation
 ```bash
