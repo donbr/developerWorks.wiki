@@ -6,7 +6,7 @@
    * using testing tools to validate blockchain logic and permissions
 
 # Pre-requisites
- * Mac or Linux workstation
+ * Mac OS or Linux workstation
  * knowledge of Docker required
  * knowledge of npm and Node.js helps
  * Hyperledger Composer v0.19.9
