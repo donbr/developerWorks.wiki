@@ -9,7 +9,7 @@
  * Mac or Linux workstation
  * knowledge of Docker required
  * knowledge of npm and Node.js helps
- * Hyperledger Composer v0.19.0
+ * Hyperledger Composer v0.19.9
 
 Additional information on [running and installing Hyperledger Composer and Fabric tools](https://hyperledger.github.io/composer/latest/installing/installing-index).
 
