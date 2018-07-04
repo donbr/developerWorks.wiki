@@ -5,6 +5,14 @@
    * creating blockchain events in a supply chain scenario (but not consuming them)
    * using testing tools to validate blockchain logic and permissions
 
+# Pre-requisites
+ * Mac or Linux workstation
+ * knowledge of Docker required
+ * knowledge of npm and Node.js helps
+ * Hyperledger Composer v0.19.0
+
+Additional information on [running and installing Hyperledger Composer and Fabric tools](https://hyperledger.github.io/composer/latest/installing/installing-index).
+
 # Destroy and recreate blockchain environment
 
 ## stop Hyperledger Fabric, cleanup Docker containers, and remove PeerAdmin card
