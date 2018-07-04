@@ -10,7 +10,7 @@
 
 ## validating what version of composer npm modules are currently installed
 ```bash
-    npm -g ls --depth=0 | grep composer
+npm -g ls --depth=0 | grep composer
 ```
 
 *sample output*
