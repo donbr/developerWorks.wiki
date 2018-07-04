@@ -11,7 +11,7 @@
  * knowledge of npm and Node.js helps
  * Hyperledger Composer v0.19.9
 
-Additional information on [running and installing Hyperledger Composer and Fabric tools](https://hyperledger.github.io/composer/latest/installing/installing-index).
+Additional information on [running and installing Hyperledger Composer and Fabric tools](https://github.com/donbr/developerWorks/wiki/Installing-Node-and-Other-Dependencies).
 
 # Destroy and recreate blockchain environment
 
