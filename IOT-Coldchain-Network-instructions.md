@@ -9,7 +9,7 @@
  * Mac OS or Linux workstation
  * knowledge of Docker required
  * knowledge of npm and Node.js helps
- * Hyperledger Composer v0.19.9
+ * Hyperledger Composer v0.19.9 is currently being used (configured in package.json)
 
 Additional information on [installing Hyperledger Composer development tools](https://github.com/donbr/developerWorks/wiki/Installing-Hyperledger-Composer-Tools-and-Prerequisites).
 
