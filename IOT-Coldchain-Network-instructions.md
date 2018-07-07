@@ -1,9 +1,9 @@
 # Reference
  * Hyperledger Composer Sample Networks - [Perishable Goods](https://github.com/hyperledger/composer-sample-networks/tree/master/packages/perishable-network)
  * Steven Perry's [Hyperledger Composer Basics](https://www.ibm.com/developerworks/cloud/library/cl-model-test-your-blockchain-network-with-hyperledger-composer-playground/index.html) developerWorks tutorial, which is a good overview of
- * blockchain network permissions
- * triggering blockchain events in a supply chain scenario
- * using testing tools to validate blockchain logic and permissions
+   * blockchain network permissions
+   * triggering blockchain events in a supply chain scenario
+   * using testing tools to validate blockchain logic and permissions
 
 # Pre-requisites
  * Mac OS or Linux
