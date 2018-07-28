@@ -1,6 +1,12 @@
 # Reference
 * [IBM Blockchain Prepare & Setup guide](https://ibm-blockchain.github.io/setup/)
 
+NOTE:  If you encounter an error message similar to the following running the Kubernetes creation script please refer to my [workaround documented on GitHub](https://github.com/IBM-Blockchain/ibm-container-service/issues/107)
+
+```bash
+Waiting for joinchannel container to be Completed
+```
+
 # Required CLIs and plugins
 1. Hyperledger Composer CLI
 ```bash
