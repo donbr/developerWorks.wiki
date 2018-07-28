@@ -27,13 +27,13 @@ NOTE:  at the time I tested it, this functionality seemed experimental.  The spe
 # Customize the Model
 
 I have found that this is required in order to:
-* improve layout and level of detail to make the model more useful
-* default _puml_ file typically has issues when trying to export the diagram
+* improve layout and level of detail to make the model more understandable
+* use the **Export Workspace Diagrams** functionality - the unedited version of the _puml_ file for more complex Blockchain Networks typically has issues when trying to 
 
 Look at the following example for formatting guidance:  [model-formatted.puml](../../blob/master/iot-coldchain-network/model-formatted.puml)
  * I highly recommend the use of the **newpage** keyword to break the model into appropriate sections
 
-To generate a model in Visual Studio Code based on the puml file, simply right click and select _Export Workspace Diagrams_.  I've found that the generator works most reliably with PNG diagrams.
+To generate a model in Visual Studio Code based on the puml file, simply right click and select _Export Workspace Diagrams_.  I've found that the generator works most reliably when creating PNG diagrams.
 
 ![Blockchain Network - Part 1](https://github.com/donbr/developerWorks/blob/master/out/iot-coldchain-network/model/composer%20page%201.png)
 
