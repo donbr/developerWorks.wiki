@@ -4,7 +4,7 @@
 
 # Generating the UML Model
 
-The Hyperledger Composer tools for Visual Studio Code includes the ability to view a UML version of the blockchain network.  This is useful for very simple and trivial networks, but for more complicated networks it doesn't effectively communicate the key participants, assets, and transactions involved.
+The Hyperledger Composer tools for Visual Studio Code include the ability to view a UML version of a blockchain network.  This is useful for very simple and trivial networks, but for more complicated networks it doesn't effectively communicate the key participants, assets, and transactions involved.
 
 The following steps allow you to customize the default format of the model, but must be re-done each time you want to update your model to reflect changes in your business network definition.
 
@@ -20,7 +20,7 @@ composer generator create -a ./dist/iot-coldchain-network.bna -f PlantUML -o .
 * creates a model.uml file in the current directory
 * I recommend changing the extension of the file to _puml_ so that when you open the file it will use the **PlantUML** editor by default.
 
-## Using Visual Studio Composer Extension
+## Using Visual Studio Composer extension
 * uses the source CTO Business Network Definition file
 
 ### Steps
@@ -30,13 +30,13 @@ composer generator create -a ./dist/iot-coldchain-network.bna -f PlantUML -o .
 * creates a composer.puml file in a temporary location on your computer.
    * for me the file showed up in the background of the Visual Studio editor, and needed to be manually saved as a local file in my project workspace
 
-NOTE:  at the time I tested it, this functionality seemed experimental.  The specific versions of the VS Code extensions I used were:
+NOTE:  at the time I tested it, this functionality seemed experimental.  The specific versions of the VS Code extensions installed on my system:
 * Hyperledger Composer - v.0.19.12
 * PlantUML - v2.8.4
 
 # Customize the Model
-* I have found that this is required in order to:
-  * improve layout and level of detail to make the model more understandable
+* I've found that this is required in order to:
+  * improve layout and level of detail to make the model understandable
   * use the **Export Workspace Diagrams** functionality - the unedited version of the _puml_ file for more complex Blockchain Networks typically has issues when trying to export diagrams (either fails or is truncated)
 
 ## Steps
