@@ -1,6 +1,6 @@
 # Reference
-Hyperledger Composer Documentation site - [Composer Generator CLI](https://hyperledger.github.io/composer/latest/reference/composer.generator.create.html)
-* I'm happy to report that the documentation for this very useful feature is getting much better
+* Hyperledger Composer Documentation site - [Composer Generator CLI](https://hyperledger.github.io/composer/latest/reference/composer.generator.create.html)
+* [PlantUML - Class Diagram Reference](http://plantuml.com/class-diagram)
 
 # Generating the UML Model
 
