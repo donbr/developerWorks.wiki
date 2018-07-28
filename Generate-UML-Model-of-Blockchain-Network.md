@@ -6,7 +6,7 @@ composer generator create -a ./dist/iot-coldchain-network.bna -f PlantUML -o .
 
 This will create a model.uml file in the current directory.  I recommend changing the extension of the file to _puml_ so that it will use the **Plant** UML editor by default.
 
-Look at the following example for formatting guidance:  [model-formatted.puml](../model-formatted.puml)
+Look at the following example for formatting guidance:  [model-formatted.puml](../iot-coldchain-network/model-formatted.puml)
  * I highly recommend the use of **page** to break the model into appropriate sections
 
 To generate a model based on the puml file, simply right click and select _Export Workspace Diagrams_.  I've found the generator work best with PNG diagrams.
