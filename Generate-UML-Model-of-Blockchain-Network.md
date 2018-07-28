@@ -4,15 +4,31 @@ Hyperledger Composer Documentation site - [Composer Generator CLI](https://hyper
 
 # Generating the UML Model
 
-The Hyperledger Composer tools for Visual Studio Code include the ability to view a UML version of the blockchain network.  This is useful for very simple and trivial networks, but for more complicated networks it doesn't effectively communicate the key participants, assets, and transactions involved.
+The Hyperledger Composer tools for Visual Studio Code includes the ability to view a UML version of the blockchain network.  This is useful for very simple and trivial networks, but for more complicated networks it doesn't effectively communicate the key participants, assets, and transactions involved.
 
 The following steps allow you to customize the default format of the model, but must be re-done each time you want to update your model to reflect changes in your business network definition.
 
+## Using Composer CLI Tools and Business Network Archive
 ```bash
 composer generator create -a ./dist/iot-coldchain-network.bna -f PlantUML -o .
 ```
 
 This will create a model.uml file in the current directory.  I recommend changing the extension of the file to _puml_ so that when you open the file it will use the **PlantUML** editor by default.
+
+## Using Visual Studio Composer Extension and source CTO Business Network Definition
+* right click the CTO model file in Visual Studio Code and select **Generate UML** from the context menu that pops up
+* this should create a composer.puml file in a temporary location on your computer.
+   * for me the file showed up in the background of the Visual Studio editor, but needed to be manually saved as a local file in my project workspace
+
+NOTE:  at the time I tested it, this functionality seemed experimental.  The specific versions of the VS Code extensions I used were:
+* Hyperledger Composer - v.0.19.12
+* PlantUML - v2.8.4
+
+# Customize the Model
+
+I have found that this is required in order to:
+* improve layout and level of detail to make the model more useful
+* default _puml_ file typically has issues when trying to export the diagram
 
 Look at the following example for formatting guidance:  [model-formatted.puml](../../blob/master/iot-coldchain-network/model-formatted.puml)
  * I highly recommend the use of the **newpage** keyword to break the model into appropriate sections
