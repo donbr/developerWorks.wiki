@@ -39,14 +39,15 @@ NOTE:  at the time I tested it, this functionality seemed experimental.  The spe
   * improve layout and level of detail to make the model more understandable
   * use the **Export Workspace Diagrams** functionality - the unedited version of the _puml_ file for more complex Blockchain Networks typically has issues when trying to export diagrams (either fails or is truncated)
 
-Look at the following example for formatting guidance:  [model-formatted.puml](../../blob/master/iot-coldchain-network/model-formatted.puml)
+## Steps
 * I highly recommend the use of the **newpage** keyword to break the model into appropriate sections
-* Additional formatting information available in the PlantUML reference  
+  * Look at the following example for formatting guidance:  [model-formatted.puml](../../blob/master/iot-coldchain-network/model-formatted.puml)
+* Additional formatting and keyword information is available from the [PlantUML reference documentation](http://plantuml.com/class-diagram) 
 
 # Generate UML Diagrams
 
 ## Steps
-# To generate a model in Visual Studio Code based on the puml file, simply right click and select _Export Workspace Diagrams_
+* To generate a model in Visual Studio Code based on the puml file, simply right click and select _Export Workspace Diagrams_
 * I've found that the generator works most reliably when creating PNG diagrams.
 
 # Sample Diagrams
