@@ -51,7 +51,7 @@ Look at the following example for formatting guidance:  [model-formatted.puml](.
 
 # Sample Diagrams
 ## based on unedited PlantUML model
-![Unedited Model]()
+![Unedited Model](https://github.com/donbr/developerWorks/blob/master/out/iot-coldchain-network/composer/composer.png)
 
 ## based on customized PlantUML model
 
